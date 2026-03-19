@@ -1,2 +1,3 @@
-# lite-docs-site-rre8
-Automated issue comment bot repository
+# Lite Docs Site Rre8
+
+Automated issue comment bot repository.
